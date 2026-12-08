@@ -5,10 +5,10 @@
 <h3> 👨🏻‍💻 &nbsp;About Me </h3>
 
 - 🎓 &nbsp; BTech in ICT.
-- 💼 &nbsp; Developer at Suluhisho Systems Limited.
+- 💼 &nbsp; Developer based in Nairobi, Kenya.
 - 🤔 &nbsp; Exploring new technologies and developing software solutions and quick hacks.
 - 🌱 &nbsp; Learning more about Cloud Architecture, Apache Kafka and System Design.
-- ✍️ &nbsp; Pursuing Mobile Apps development and Academic Writing as hobbies/side hustles.
+- ✍️ &nbsp; Pursuing Mobile Backend software development and AI Training.
 - ☕ &nbsp; I believe, a perfect cup of coffee can be the ultimate solution for any stress. 
 
 
